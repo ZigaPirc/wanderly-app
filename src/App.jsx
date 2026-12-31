@@ -824,10 +824,7 @@ export default function App() {
     setAiLoading(true);
     setAiError('');
 
-    const apiKey =
-      (typeof globalThis !== 'undefined' && globalThis.VITE_GEMINI_API_KEY) ||
-      (typeof process !== 'undefined' && process.env && process.env.VITE_GEMINI_API_KEY) ||
-      '';
+    const apiKey = import.meta.env.VITE_GEMINI_API_KEY || '';
     const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
 
     const baseLocationText = aiForm.startingLocation?.trim()
