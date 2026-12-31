@@ -2224,7 +2224,7 @@ Provide realistic attractions, restaurants/cafes, transport tips, estimated cost
         </main>
 
         {/* Mobile Bottom Navigation */}
-        <nav className="md:hidden fixed bottom-0 left-0 right-0 z-30 flex justify-around bg-white/95 dark:bg-[#121716]/95 backdrop-blur-md border-t border-stone-200/80 dark:border-stone-800 py-2 px-1">
+        <nav className="md:hidden fixed bottom-14 left-0 right-0 z-30 flex justify-around bg-white/95 dark:bg-[#121716]/95 backdrop-blur-md border-t border-stone-200/80 dark:border-stone-800 py-2 px-1">
           {[
             { id: 'home', label: 'Home', icon: Home },
             { id: 'explore', label: 'Explore', icon: Compass },
@@ -2383,3 +2383,4 @@ Provide realistic attractions, restaurants/cafes, transport tips, estimated cost
     </div>
   );
 }
+
